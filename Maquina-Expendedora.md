@@ -1,4 +1,8 @@
-Buenas! Soy Ioana, alumna de la asignatura Sistemas Empotrados y de Tiempo Real en la carrera de Ingeniería de Robótica Software en la URJC, y en la siguiente página estaré explicando la práctica 3 sobre una máquina expendedora.
+Buenas! Soy Ioana, alumna de la asignatura Sistemas Empotrados y de Tiempo Real en la carrera de Ingeniería de Robótica Software en la URJC, y en la siguiente página estaré explicando la práctica 3 sobre una máquina expendedora. Antes debo aclarar que esta práctica de normal se hace con una placa Arduino UNO, pero debido a que la que se me proporcionó estaba defectuosa se me dio en cambio una placa Arduino MEGA, de ahí el uso de la misma en fritzing.
+
+***
+# Esquema de Fritzing
+![Esquema Fritzing](https://github.com/ioana-pasca/maquina_expendedora_arduino/blob/main/resources/img/maquina_expendedora_bb.png)
 
 # Tabla de Contenidos
 1. [Resumen](#resumen)
@@ -61,6 +65,6 @@ En el código principal voy cambiando de estado según ciertas flags o condicion
 
 # Resultado Final
 En el siguiente video se muestra el funcionamiento del programa que hay subido en el repositorio:
-[![video maquina expendedora]()](https://youtu.be/RAoA9m24ibQ)
+[![video maquina expendedora](https://github.com/ioana-pasca/maquina_expendedora_arduino/blob/main/resources/img/thumbnail.jpeg)](https://youtu.be/RAoA9m24ibQ)
 
 Se puede ver que mi sensor DHT no detecta bien la temperatura ni la humedad o me arroja valores "nan" y creo que se debe a que mi unidad esta defectuosa debido a que ha pasado por más manos antes de usarlo. De todos modos el código debería funcionar bien con un buen sensor.
