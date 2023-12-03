@@ -61,3 +61,6 @@ En el código principal voy cambiando de estado según ciertas flags o condicion
 
 # Resultado Final
 En el siguiente video se muestra el funcionamiento del programa que hay subido en el repositorio:
+[![video maquina expendedora]()](https://youtu.be/RAoA9m24ibQ)
+
+Se puede ver que mi sensor DHT no detecta bien la temperatura ni la humedad o me arroja valores "nan" y creo que se debe a que mi unidad esta defectuosa debido a que ha pasado por más manos antes de usarlo. De todos modos el código debería funcionar bien con un buen sensor.
